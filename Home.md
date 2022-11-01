@@ -1,5 +1,10 @@
 Welcome to the CO452_java_jjazeena wiki!
-When I am writing the coding i missed the "" for String, Then i have rectified the issue.
+
+
+I have chosen 11 songs to add to the list.
+
+
+When I am writing the coding I missed the "" for String, Then I have rectified the issue.
 
 When I have doing 'for' I've missed the ; then it gave a syntax error. Then find out the mistake and rectified.
 
