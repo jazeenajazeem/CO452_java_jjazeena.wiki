@@ -3,4 +3,4 @@
 
 ** Remove a song from the list**
 
-I have used, songs.remove(0); method and it removed the first song from the list(Songs lynnAnderson = new Songs("RoseGarden", "lynnAnderson", 908765430);) and displayed the rest.
+I have used, songs.remove(0); method and it removed the first song from the list("RoseGarden", "lynnAnderson", 908765430);) and displayed the rest of the songs.
