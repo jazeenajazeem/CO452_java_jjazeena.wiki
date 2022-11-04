@@ -20,3 +20,5 @@ When I run the Program It displayed all the songs list as follows;
 
 Tried if condition to display play count.
 
+It successfully remove songs from the list.
+
