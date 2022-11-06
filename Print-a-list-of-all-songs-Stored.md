@@ -15,7 +15,6 @@ I have uploaded the screenshot of the output in the GitHub image folder.
 
 ### **OUTPUT** - Print All 11 Songs
 
-
-<img width="748" alt="Display-All 11 Songa" src="https://user-images.githubusercontent.com/116195400/200070286-2ace11d4-7a5b-4530-874b-b9cbb22afcec.png">
+<img width="749" alt="Display all 11 songs" src="https://user-images.githubusercontent.com/116195400/200175420-e13369a0-c600-4b44-8a7d-74614a054915.png">
 
 
