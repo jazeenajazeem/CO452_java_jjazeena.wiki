@@ -12,6 +12,7 @@ I have uploaded the screenshot of the output in the GitHub image folder.
 
 ## **Output after removing the first and sixth song from the list**
 
-<img width="655" alt="Output-After removing songs" src="https://user-images.githubusercontent.com/116195400/200071590-f3264131-7a62-4f77-999e-7a7260dd5713.png">
+<img width="791" alt="Output-After removing songs" src="https://user-images.githubusercontent.com/116195400/200175472-d89f7684-1778-4f35-ad54-8f18f853a08a.png">
+
 
 
