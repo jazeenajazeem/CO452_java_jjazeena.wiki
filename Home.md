@@ -6,7 +6,7 @@ I have chosen 11 songs to add to the list. I have used add method to add songs a
 
 Then I have used PrintLn method to Print the song list.
 
-Created class called Songs.
+I've Created the class called Songs.
 I have given /t to give space between text and aligned appropriately.
 
 **Testing:** solving problems.
